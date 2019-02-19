@@ -2,7 +2,7 @@ HTTP stands for Hypertext Transfer Protocol. It's a stateless, application-layer
 
 HTTP is called a stateless protocol because each command is executed independently, without any knowledge of the commands that came before it. 
 
-HTTP use request/response cycles to communicate.
+HTTP use request/response cycles to communicate. TEXT OVER TCP.
 
 At the heart of web communications is the request message, which are sent via Uniform Resource Locators (URLs).
 
