@@ -16,3 +16,9 @@ HTTP verbs such as GET, POST, PUT, and DELETE and used to tell the host what to 
 Once a request is made to the server. The server responds with a response code which could mean a variety of different things... See this [link](https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177)
 
 A RESTful API is an application program interface (API) that uses HTTP requests to GET, PUT, POST and DELETE data.
+This is a good resource [link](https://www.youtube.com/watch?v=Q-BpqyOT3a8)
+
+API = Application Program Interface
+
+REST = Representational State Transfer
+
